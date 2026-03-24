@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Mail Portal</title>
+</head>
+
+<body style="text-align:center; font-family:sans-serif;">
+
+  <h2>🔐 Enter Password</h2>
+
+  <input type="password" id="pass" placeholder="Enter password">
+  <br><br>
+  <button onclick="check()">Enter</button>
+
+  <div id="content" style="display:none;">
+    <h3>📬 Welcome to your Mail Portal</h3>
+    <br>
+    <a href="https://mail.google.com" target="_blank">
+      👉 Open Gmail
+    </a>
+  </div>
+
+  <script>
+    function check() {
+      let p = document.getElementById("pass").value;
+
+      if(p === "1234") {
+        document.getElementById("content").style.display = "block";
+      } else {
+        alert("Wrong password");
+      }
+    }
+  </script>
+
+</body>
+</html>
